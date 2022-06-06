@@ -1,5 +1,6 @@
 Welcome to the wardrobe wiki!
 
+![image](https://user-images.githubusercontent.com/39103280/172266468-98266045-00d2-4baf-81ec-fac636ba14ff.png)
 
 
 Wardrobe is an app designed to assist users in their personal shopping experiences. Users will have access
