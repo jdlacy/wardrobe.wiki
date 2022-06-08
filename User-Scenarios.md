@@ -2,4 +2,4 @@
 
 * User Scenario #2: 47-year-old Megan is planning a trip for her family to go to a warm, tropical destination this winter. While preparing for the trip, she decides to purchase some newer clothing specifically for the trip. Unfortunately, the warm-weather clothing is packed away for the season. Megan does not want to unpack all of the season's clothing for the family to figure out what she should buy that is new, and wishes she had a way to visually manage her family's clothing in storage.
 
-* User Scenario #3: 
+* User Scenario #3: 35-year-old Doug likes to coordinate different outfits for different days and occasions. He has always found that while he enjoys the process of selecting outfits and mixing and matching styles, he recognizes that it consumes a significant amount of time that could be spent doing other things. He would like a way to visualize his wardrobes so he can spend less time choosing and more time enjoying.
