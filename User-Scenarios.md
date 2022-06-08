@@ -1,5 +1,5 @@
 * User Scenario #1: 18-year-old Jessica wants to buy a new top for the weekend. She wants to make sure it will fit in with her current clothing selection at home. She cannot always remember what she has at the time of shopping, so she relies on a note-taking application whenever she goes out shopping.
 
-* User Scenario #2: 47-year-old Megan is planning a trip for her family to go to a warm, tropical destination this winter.
+* User Scenario #2: 47-year-old Megan is planning a trip for her family to go to a warm, tropical destination this winter. While preparing for the trip, she decides to purchase some newer clothing specifically for the trip. Unfortunately, the warm-weather clothing is packed away for the season. Megan does not want to unpack all of the season's clothing for the family to figure out what she should buy that is new, and wishes she had a way to visually manage her family's clothing in storage.
 
-* User Scenario #3:
+* User Scenario #3: 
